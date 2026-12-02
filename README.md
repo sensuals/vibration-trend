@@ -1,1 +1,1 @@
-# Vibration Trend
+# A small program
