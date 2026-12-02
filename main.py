@@ -6,7 +6,7 @@ def main(t,v):
   C=lambda:(T,None)if 2<=sum(x>P+.114 for x in b[h:])<=5 and Z-a[h]<7 and all(sort(b[i:i+5])<sort(b[h:])-.097 for i in range(0,h-4,5))and b[h]-b[-1]<=.085 else(F,None);c=[sort(b[i:i+3])for i in range(m-2)];p=[0]
   for z in b:p+=p[-1]+z,
   k=max(range(1,m),key=lambda i:p[m]*i-p[i]*m if a[i]<=Z-14 else-1e9)
-  P=sort(b[:k]);g=min(range(k+1),key=lambda i:p[i]-i*(P+.09));e=next((i for i in range(g,m-3)if min(c[i:i+2])>P+.061),g);w=(m-g)//3;r=g+w;E=sort(b[g:r]);L=sort(b[r+w:]);u=sort(b[r:r+w]or[L]);d=L-P;x=z=i=0;h=m-1;v=[]
+  P=sort(b[:k]);g=min(range(k+1),key=lambda i:p[i]-i*(P+.09));e=next((i for i in range(g,m-3)if min(c[i:i+2])>P+.061),g);w=(m-g)//3;r=g+w;L=sort(b[r+w:]);E=sort(b[g:r]);u=sort(b[r:r+w]or[L]);d=L-P;x=z=i=0;h=m-1;v=[]
   while i<m-2:
     if c[i]<=P+.114:i+=1;continue
     j=i
@@ -16,7 +16,7 @@ def main(t,v):
       if i-j>=5 and s-P>.13:v+=s-P,
       if s-P>max(z,.13)and c[j]<s and d<=.13:z=s-P;x=j
   if not x and sum(v>P+.061 for v in b[e:])<7:return C()
-  y=(m+g)//2;t=sort(a[g:r]);n=m-y<=sum(v<=P+.03 for v in b[y:])*7;s=L-E;y=L-u;f=s>.06 and y>.02 and y>.08*(d-s)and max([c[i+2]-c[i]for i in range(max(0,g-2),min(m-4,e+3))]+[0])<.3
+  t=sort(a[g:r]);y=(m+g)//2;n=m-y<=sum(v<=P+.03 for v in b[y:])*7;s=L-E;y=L-u;f=s>.06 and y>.02 and y>.08*(d-s)and max([c[i+2]-c[i]for i in range(max(0,g-2),min(m-4,e+3))]+[0])<.3
   l=A if x and max(c)-L>.09 and(len(v)<2 or max(v[1:])<=.7*v[0]and d<=.13)else B if f else K if d>.061 else 0
   if not l or n and l!=A:return C()
   if l==A:g=x
